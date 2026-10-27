@@ -49,6 +49,7 @@ Thanks to nobu, hsbt and everyone who commented on these tickets over the years.
 - [Largo/ruby_pptx](https://github.com/Largo/ruby_pptx): a Ruby port of python-pptx. Create, read and update PowerPoint files. [Gem](https://rubygems.org/gems/ruby_pptx)
 
 ## Recent Projects
+- [IronRuby: Ruby for .NET](https://github.com/Largo/ironruby). I forked IronRuby and got it to work with .NET 8 and 10 and made it Ruby 4.0 compatible. 
 - [Largo/ocran: Turn Ruby Scripts into .exe files. Now with Linux and MacOS Support](https://github.com/Largo/ocran). Cosmopolitain LibC Support means that a simple Rails app can be shipped as an executable and will run everywhere.
 - [Largo/cosmoruby: Actually Portable Ruby Executables](https://github.com/Largo/cosmoruby)
 - [Largo/HacketyHack: HacketyHack working in 2026](https://github.com/Largo/hacketyhack). Includes [clogs](https://rubygems.org/gems/clogs), which runs Shoes programs on plain CRuby with native widgets (libui), no browser engine or JVM needed.
