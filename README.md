@@ -26,8 +26,6 @@ This should be in Ruby 4.1 this Christmas, so the short delay when a Ruby progra
 
 I also tried YJIT on Windows. It had never run there ([#19325](https://bugs.ruby-lang.org/issues/19325)), and in August 2026 I got an [experimental port](https://github.com/Largo/ruby/pull/1) working with a lot of help from AI. It mostly showed that it could be done. hsbt then wrote a proper implementation for mswin ([ruby/ruby#19114](https://github.com/ruby/ruby/pull/19114)), which passes the test suite and runs about 2× faster than the interpreter in his benchmarks. It is waiting for review now.
 
-Thanks to nobu, hsbt and everyone who commented on these tickets over the years.
-
 ## New this autumn (2026)
 <table><tr>
 <td width="33%"><a href="https://github.com/Largo/chunkybacon"><img src="https://raw.githubusercontent.com/Largo/chunkybacon/main/docs/social/twitter-card.png" alt="Chunky Bacon: learn Ruby in your browser"></a></td>
@@ -49,6 +47,7 @@ Thanks to nobu, hsbt and everyone who commented on these tickets over the years.
 - [Largo/ruby_pptx](https://github.com/Largo/ruby_pptx): a Ruby port of python-pptx. Create, read and update PowerPoint files. [Gem](https://rubygems.org/gems/ruby_pptx)
 
 ## Recent Projects
+- [rubyos](https://github.com/Largo/rubyos): a small x86-64 operating system written in Ruby, compiled by Spinel. Boots in QEMU.
 - [IronRuby: Ruby for .NET](https://github.com/Largo/ironruby). I forked IronRuby and got it to work with .NET 8 and 10 and made it Ruby 4.0 compatible. 
 - [Largo/ocran: Turn Ruby Scripts into .exe files. Now with Linux and MacOS Support](https://github.com/Largo/ocran). Cosmopolitain LibC Support means that a simple Rails app can be shipped as an executable and will run everywhere.
 - [Largo/cosmoruby: Actually Portable Ruby Executables](https://github.com/Largo/cosmoruby)
